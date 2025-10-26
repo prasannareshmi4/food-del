@@ -1,0 +1,45 @@
+.app-download {
+  background-color: #f7f7f7;
+  padding: 50px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.app-download-content {
+  text-align: center;
+  max-width: 600px;
+}
+
+.app-download-content h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.app-download-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.store-icon {
+  width: 150px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.store-icon:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .app-download-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .store-icon {
+    width: 120px;
+  }
+}

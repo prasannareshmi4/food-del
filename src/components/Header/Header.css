@@ -1,0 +1,60 @@
+.header {
+    height: 34vw;
+    margin: 30px auto;
+    background-image: url('/header_image.png');
+    background-size: cover; /* better than contain for full background */
+    background-position: center;
+    position: relative;
+}
+
+.header-content {
+    position: absolute; /* Changed from relative */
+    bottom: 5%;          /* Push to bottom */
+    left: 6vw;           /* Push to left */
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    color: rgb(15, 3, 3);
+}
+
+.header-content h2 {
+    font-weight: 500;
+    color: rgb(8, 13, 15);
+    font-size: max(4.5vw,22px);
+}
+
+@media (max-width: 768px) {
+    .header {
+        height: 45vw;
+    }
+
+    .header-content {
+        bottom: 5%;
+        left: 5vw;
+        max-width: 80%;
+        gap: 2vw;
+    }
+
+    .header-content h2 {
+        font-size: max(5vw, 18px);
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 55vw;
+    }
+
+    .header-content {
+        left: 4vw;
+        gap: 2.5vw;
+        max-width: 90%;
+    }
+
+    .header-content h2 {
+        font-size: max(6vw, 16px);
+    }
+}
+

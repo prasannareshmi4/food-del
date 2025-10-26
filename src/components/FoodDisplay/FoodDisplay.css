@@ -1,0 +1,17 @@
+.food-display {
+  padding: 40px 60px;
+  background-color: #fdfdfd;
+}
+
+.food-display h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #333;
+}
+
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
